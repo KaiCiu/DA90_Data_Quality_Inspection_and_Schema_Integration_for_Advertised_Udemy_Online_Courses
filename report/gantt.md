@@ -12,5 +12,4 @@ gantt
     Build Gantt & report template     :milestone, m1, 2026-11-27, 0d
     Collect draft content       :r4_draft, 2026-11-28, 1d
     Merge & proofread final report      :r4_final, 2026-11-29, 1d
-    Final submission      :milestone, m2, 2026-11-30, 0d
-    ```
+    Final submission      :milestone, m2, 2026-11-30, 0d```
