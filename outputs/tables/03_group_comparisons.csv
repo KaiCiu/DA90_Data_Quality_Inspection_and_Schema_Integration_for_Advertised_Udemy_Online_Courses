@@ -1,0 +1,11 @@
+,course_count,median,Q1,Q3,minimum,maximum,IQR,category_type
+Free,310,4869.5,2222.25,10637.5,1,268923,8415.25,Pricing
+Paid,3362,736.0,90.25,2058.25,0,121584,1968.0,Pricing
+Business Finance,1191,486.0,59.0,1617.0,0,65576,1558.0,Subject
+Graphic Design,602,385.5,35.0,1445.25,0,53851,1410.25,Subject
+Musical Instruments,680,138.0,31.0,870.25,0,101154,839.25,Subject
+Web Development,1199,2412.0,1127.0,6873.0,19,268923,5746.0,Subject
+All Levels,1925,1000.0,165.0,2570.0,0,268923,2405.0,Difficulty
+Beginner Level,1268,962.0,81.0,2929.5,0,161029,2848.5,Difficulty
+Expert Level,58,459.0,56.75,1253.75,1,5172,1197.0,Difficulty
+Intermediate Level,421,481.0,68.0,1758.0,0,29167,1690.0,Difficulty

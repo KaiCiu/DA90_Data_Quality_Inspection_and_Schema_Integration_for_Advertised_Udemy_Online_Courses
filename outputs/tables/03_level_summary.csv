@@ -1,0 +1,5 @@
+level,course_count,median,Q1,Q3,minimum,maximum,IQR
+All Levels,1925,1000.0,165.0,2570.0,0,268923,2405.0
+Beginner Level,1268,962.0,81.0,2929.5,0,161029,2848.5
+Expert Level,58,459.0,56.75,1253.75,1,5172,1197.0
+Intermediate Level,421,481.0,68.0,1758.0,0,29167,1690.0

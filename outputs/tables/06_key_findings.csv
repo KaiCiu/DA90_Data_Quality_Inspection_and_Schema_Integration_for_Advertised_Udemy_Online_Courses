@@ -1,0 +1,8 @@
+Analysis,Metric,Result,Interpretation
+Dataset Overview,Total Courses,3672.0,Number of courses included after cleaning.
+Pricing,Free Courses,310.0,Number of courses offered without payment.
+Pricing,Paid Courses,3362.0,Number of courses offered at a price.
+Popularity,Median Subscribers,912.0,Typical course popularity based on median subscribers.
+Popularity,Maximum Subscribers,268923.0,Highest observed subscriber count.
+Course Structure,Median Lectures,25.0,Typical number of lectures per course.
+Course Structure,Median Duration,2.0,Typical course duration in hours.

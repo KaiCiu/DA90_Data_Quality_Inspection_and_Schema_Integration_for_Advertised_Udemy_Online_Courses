@@ -1,0 +1,5 @@
+subject,course_count,median,Q1,Q3,minimum,maximum,IQR
+Business Finance,1191,486.0,59.0,1617.0,0,65576,1558.0
+Graphic Design,602,385.5,35.0,1445.25,0,53851,1410.25
+Musical Instruments,680,138.0,31.0,870.25,0,101154,839.25
+Web Development,1199,2412.0,1127.0,6873.0,19,268923,5746.0
